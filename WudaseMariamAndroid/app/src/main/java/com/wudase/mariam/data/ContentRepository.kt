@@ -39,7 +39,7 @@ object ContentRepository {
         root.optJSONObject("ui")?.keys()?.forEach { key ->
             ui[key] = strMap(root.getJSONObject("ui").getJSONObject(key))
         }
-        AppContent(
+        return AppContent(
             appName = app.optString("name", "Wudase Mariam"),
             appNameAm = app.optString("nameAm", app.optString("name")),
             languages = langs,

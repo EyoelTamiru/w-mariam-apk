@@ -74,7 +74,9 @@ fun HomeScreen(
                             DropdownMenuItem(
                                 text = { Text(l.label) },
                                 onClick = { onLangChange(l.code); langMenu = false },
-                                trailingIcon = if (l.code == lang) { { Text("✓") } else null },
+                                trailingIcon = if (l.code == lang) {
+                                    { Text("✓") }
+                                } else null,
                             )
                         }
                     }

@@ -1,6 +1,7 @@
 package com.wudase.mariam
 
 import android.app.Application
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
