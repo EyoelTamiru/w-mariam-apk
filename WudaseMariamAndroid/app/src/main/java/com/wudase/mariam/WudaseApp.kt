@@ -48,7 +48,8 @@ fun WudaseApp(
     }
 
     var lang by rememberSaveable { mutableStateOf(content.defaultLanguage) }
-    var dark by rememberSaveable { mutableStateOf(isSystemInDarkTheme()) }
+    val systemDark = isSystemInDarkTheme()
+    var dark by rememberSaveable { mutableStateOf(systemDark) }
     var scale by rememberSaveable { mutableStateOf(1f) }
 
     WudaseMariamTheme(darkTheme = dark) {
