@@ -6,7 +6,7 @@ A Kotlin and Jetpack Compose prayer app for the Ethiopian Orthodox Tewahedo Chur
 
 - Amharic and Ge’ez prayer text, bundled locally in `app/src/main/assets/wudase_mariam.json`.
 - A focused home layout with the daily prayer first, then Sunday through Saturday, followed by available special prayers. The home list uses a single bold title per row, compact localized weekday names, and a subtle highlight for today.
-- Search and row numbering are omitted from the home screen. Melka Eyesus and Melka Edom remain in the bundled content source but are intentionally hidden from the main list.
+- Search and row numbering are omitted from the home screen. Melka Eyesus is available in the list in both languages. Melka Edom remains in the bundled content source but is intentionally hidden from the main list. The supplied Amharic Melka Eyesus text is an edition notice; the supplied Ge’ez text contains the full prayer.
 - Prayer reader with adjustable type size, a clear reading surface, and back navigation.
 - Light/dark theme and language selection.
 - Optional daily prayer reminders with time and weekday settings.
