@@ -46,14 +46,14 @@ fun HomeScreen(
     val today = Calendar.getInstance().get(Calendar.DAY_OF_WEEK) - 1 // 0=Sunday
 
     // Keep the daily prayer first, then the weekday cycle, followed by special prayers.
-    // Melka Eyesus and Melka Edom are intentionally omitted from the home list.
+    // Melka Edom is omitted from the home list; Melka Eyesus is available from its source content.
     val ordered = remember(content.parts) {
         listOf(
             content.parts.filter { it.id == "zeweter" },
             content.parts.filter { it.dayOfWeek == 0 },
             content.parts.filter { it.dayOfWeek != null && it.dayOfWeek in 1..6 },
             content.parts.filter { it.id != "zeweter" && it.dayOfWeek == null },
-        ).flatten().filterNot { it.id == "melka-eyesus" || it.id == "melka-edom" }
+        ).flatten().filterNot { it.id == "melka-edom" }
     }
 
     val reminderPrefs = remember(remEnabled) { ReminderPrefs.load(context) }
