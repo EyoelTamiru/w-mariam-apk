@@ -57,7 +57,7 @@ fun HomeScreen(
     }
 
     val reminderPrefs = remember(remEnabled) { ReminderPrefs.load(context) }
-    val reminderTime = "${String(reminderPrefs.hour).padStart(2, '0')}:${String(reminderPrefs.minute).padStart(2, '0')}"
+    val reminderTime = "${reminderPrefs.hour.toString().padStart(2, '0')}:${reminderPrefs.minute.toString().padStart(2, '0')}"
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
